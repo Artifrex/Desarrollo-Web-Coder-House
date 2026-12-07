@@ -1,3 +1,11 @@
+/*Títulos*/ 
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/*Subtítulos*/
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/*Párrafos*/
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Palanquin:wght@100;200;300;400;500;600;700&display=swap');
+
+/*Colores*/
 
 header {
     background-color: #EFEAE0;
@@ -25,7 +33,7 @@ nav ul {
     color: #738E3A;
     text-decoration: none;
 }
-.botonBusqueda {
+.boton {
     background-color: #284402;
     color: #EFEAE0;
 }
@@ -34,7 +42,6 @@ nav ul {
     color: #738E3A;
     text-decoration: none;
 }
-
 
 
 
@@ -48,4 +55,38 @@ footer a{
     text-decoration: none;
 }
 
+
+/*Textos*/
+
+p, ul, li {
+    font-family: 'Palanquin', sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+}
+
+.bienvenida {
+    font-family: 'Lato', serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+
+h1{
+    font-family: 'Montserrat', serif;
+    font-weight: 700;
+    font-size: 3rem;
+}
+
+h2,h3,h4 {
+    font-family: 'Lato', serif;
+    font-weight: 500;
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+h4{
+    font-size: 1.1rem;
+}
 
