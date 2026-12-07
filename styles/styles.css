@@ -5,13 +5,10 @@
 /*Párrafos*/
 @import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Palanquin:wght@100;200;300;400;500;600;700&display=swap');
 
-/*Colores*/
-
-header {
-    background-color: #EFEAE0;
-    color: #284402;
+html{ /*Determina el valor de los rem en 10px*/
+    font-size: 62.5%;
 }
-
+/*Colores*/
 
 
 body {
@@ -55,19 +52,47 @@ footer a{
     text-decoration: none;
 }
 
+/*Imágenes*/
 
+ .logo {
+    width: 20%;
+ }
+
+ .bannerPresentacion {
+    width: 100%;
+    height: auto;
+ } 
+
+ .bannerLlamativo {
+    width: 50%;
+    height: auto;
+ }
+ 
+ .imgCategorias {
+    width: 8%;
+    height: auto;
+ }
+
+ .imgProductos {
+    width: 15%;
+    height: auto;
+ }
 /*Textos*/
+
+.buscador {
+    font-size: 2.5rem;
+}
 
 p, ul, li {
     font-family: 'Palanquin', sans-serif;
     font-weight: 400;
-    font-size: 1rem;
+    font-size: 1.52rem;
 }
 
 figcaption {
     font-family: 'Palanquin', sans-serif;
     font-weight: 400;
-    font-size: 1.3rem;
+    font-size: 1.8rem;
     text-decoration: none;
     color:#738E3A
 }
@@ -81,20 +106,20 @@ figcaption {
 h1{
     font-family: 'Montserrat', serif;
     font-weight: 700;
-    font-size: 3rem;
+    font-size: 4rem;
 }
 
 h2,h3,h4 {
     font-family: 'Lato', serif;
     font-weight: 500;
-    font-size: 2rem;
+    font-size: 2.5rem;
 }
 
 h3 {
-    font-size: 1.5rem;
+    font-size: 2rem;
 }
 
 h4{
-    font-size: 1.1rem;
+    font-size: 1.5rem;
 }
 
