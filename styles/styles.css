@@ -1,0 +1,51 @@
+
+header {
+    background-color: #EFEAE0;
+    color: #284402;
+}
+
+
+
+body {
+    background-color: #EFEAE0;
+    color: #284402; 
+}
+
+nav a{
+    text-decoration: none;
+    color:#284402;    
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+.infoPagosIndex a{
+    background-color: #EFEAE0;
+    color: #738E3A;
+    text-decoration: none;
+}
+.botonBusqueda {
+    background-color: #284402;
+    color: #EFEAE0;
+}
+.articulos a{
+    background-color: #EFEAE0;
+    color: #738E3A;
+    text-decoration: none;
+}
+
+
+
+
+footer {
+    background-color: #284402;
+    color: #EFEAE0;
+}
+
+footer a{
+    color: #EFEAE0;
+    text-decoration: none;
+}
+
+

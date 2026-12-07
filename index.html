@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Distribuidora Ángel Bazar </title>
+    <link rel="stylesheet" href="styles/styles.css"> <!--enlace a la hoja de estilos -->
 </head>
 
 <body>
@@ -20,6 +21,13 @@
                 <li> <a href="pages/contacto.html">¡Contactanos!</a> </li>
                 <li> <a href="pages/politicasCambioDevolucion.html">Políticas de Cambio y Devolución</a> </li>
             </ul>
+            
+            <form action="">
+                <label for="bùsqueda"></label>
+                <input type="text" id="búsqueda" name="búsqueda" placeholder="¿Qué estás buscando?">
+                <button type="submit" class="botonBusqueda">Buscar </button>
+            </form>
+
         </nav>
 
     </header>
@@ -47,7 +55,7 @@
         <section> <!-- Categorias destacadas-->
             <h2>Categorías Principales</h2> 
 
-            <article> 
+            <article class="articulos"> 
                 <h3> Artículos Térmicos</h3>
                 <figure>
                     <a href="pages/categorias.html#articulosTermicos">
@@ -57,7 +65,7 @@
                 </figure>
             </article>
 
-           <article> 
+           <article class="articulos"> 
                 <h3> Cubiertos</h3>
                 <figure>
                     <a href="pages/categorias.html#cubiertos">
@@ -67,7 +75,7 @@
                 </figure>
             </article>
 
-            <article> 
+            <article class="articulos"> 
                 <h3> Cacerolas</h3>
                 <figure>
                     <a href="pages/categorias.html#cacerolas">
@@ -77,7 +85,7 @@
                 </figure>
             </article>
 
-            <article> 
+            <article class="articulos"> 
                 <h3>Cerámica</h3>
                 <figure>
                     <a href="pages/categorias.html#cerámica">
@@ -89,7 +97,7 @@
 
         </section>
 
-        <section> <!-- Información sobre pagos y envíos-->
+        <section class="infoPagosIndex"> <!-- Información sobre pagos y envíos-->
             <h2> Información Importante</h2>
 
             <h3> Pagos</h3>
