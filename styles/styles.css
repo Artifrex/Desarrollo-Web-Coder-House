@@ -48,7 +48,11 @@ nav ul {
 }
 
 .textoDestacado {
-    color: #738E3A;
+    color: #EFEAE0;
+    border-radius: 8px;
+    background-color: #284402;
+
+    padding: 0px 10px 0px 10px;
 }
 
 .infoPagosIndex a{
@@ -64,6 +68,8 @@ nav ul {
 .botonBusqueda {
     background-color: #284402;
     color: #EFEAE0;
+    padding: 5px 10px;
+    border: none;
 }
 
 .articulos a{
@@ -92,20 +98,34 @@ footer a{
     max-width: 100%;
     height: auto;
     flex-shrink: 0; /* Evita que se deforme si la pantalla se achica */
-
  }
-
 
  .bannerPresentacion {
     width: 100%;
     height: auto;
- } 
-
- .bannerLlamativo {
-    width: 50%;
-    height: auto;
  }
- 
+
+/*Hace flexible al contenedor DIRECTO de los dos artículos: el figure */
+.bannerLlamativo figure {
+  display: flex;
+  flex-wrap: wrap;           /* Permite que los banners se acomoden en varias filas si la pantalla es pequeña */
+  gap: 20px;                 /* Separación entre ambos banners */
+  justify-content: center;   /* Centra los dos banners en la pantalla */
+  margin: 0px 20px;   
+}
+
+/*Cada artículo se reparte el espacio de forma equitativa */
+.bannerLlamativo article {
+  flex: 1 1 400px;                   /* Ambos ocupan el mismo ancho */
+  max-width: 600px;          
+}
+
+/*Las imágenes se adaptan al 100% del ancho de su tarjeta */
+.cardBanner {
+  width: 100%;
+  height: auto;
+}
+
  .imgCategorias {
     width: 8%;
     height: auto;
@@ -146,6 +166,7 @@ figcaption {
 .pDescriptivo {
     font-size: 2.5rem;
     text-align: center;
+    margin: 20px 10px 20px 10px;
 }
 
 
