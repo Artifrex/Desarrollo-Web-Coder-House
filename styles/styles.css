@@ -21,6 +21,7 @@ header{
     justify-content: space-between;
     padding: 10px 20px;
     
+    background-color: #e9e4d9;
 }
 
 /*Colores*/
@@ -129,16 +130,17 @@ footer a{
 .cardsDestacadas {
     display: flex;
     gap: 20px;
-    margin: 0px 20px;
-    padding: 20px;
+    margin: 20px;
     flex-wrap: wrap;
     justify-content: space-between;
+    
+    background-color: #e9e4d9;
 }
 
 .cardsDestacadas article {
     margin: 20px;
     padding: 20px;
-    width: 150px;
+    width: 200px;
     box-sizing: border-box;   /* Asegura que el padding no agrande el ancho */
 }
 
@@ -146,6 +148,7 @@ footer a{
     flex: 1 1 60px;
     max-width: 110px;
 }
+
 
  .imgCategorias {
     margin: 15px 0px;
@@ -218,6 +221,29 @@ h4{
     text-decoration: none;
 }
 
+.infoPagosIndex h2 {
+    text-align: center;
+    margin:30px;
+}
+
+.infoPagosIndex .cardsDestacadas article {
+    width: 320px;      
+    flex: 1 1 280px;   
+    max-width: 400px;  
+}
+
+.infoPagosIndex .cardsDestacadas h3 {
+    text-align: center;
+    margin:30px;
+}
+
+.infoPagosIndex .cardsDestacadas article div {
+    text-align: center;
+    margin:30px;
+    font-size: 2rem;
+
+}
+
 .valores h2, h3 {
     text-decoration: underline;
 }
@@ -230,3 +256,4 @@ h4{
     text-align: center;
     margin: 30px;
 }
+
